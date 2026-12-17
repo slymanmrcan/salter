@@ -1,0 +1,85 @@
+gui/501/com.example.englishdaily = {
+	active count = 0
+	path = /Users/testuser/Library/LaunchAgents/com.example.englishdaily.plist
+	type = LaunchAgent
+	state = not running
+
+	program = /Volumes/Main/Project-Main/pos/english-daily/scripts/run-once.sh
+	arguments = {
+		/Volumes/Main/Project-Main/pos/english-daily/scripts/run-once.sh
+	}
+
+	working directory = /Volumes/Main/Project-Main/pos/english-daily
+
+	inherited environment = {
+		SSH_AUTH_SOCK => /var/run/com.apple.launchd.5juFQEdqIx/Listeners
+	}
+
+	default environment = {
+		PATH => /usr/bin:/bin:/usr/sbin:/sbin
+	}
+
+	environment = {
+		OSLogRateLimit => 64
+		XPC_SERVICE_NAME => com.example.englishdaily
+	}
+
+	domain = gui/501 [100021]
+	asid = 100021
+	minimum runtime = 300
+	exit timeout = 5
+	runs = 1
+	last exit code = 127
+
+	event triggers = {
+		com.example.englishdaily.268435471 => {
+			keepalive = 0
+			service = com.example.englishdaily
+			stream = com.apple.launchd.calendarinterval
+			monitor = com.apple.UserEventAgent-Aqua
+			descriptor = {
+				"Minute" => 0
+				"Hour" => 16
+			}
+		}
+	}
+
+	event channels = {
+		"com.apple.launchd.calendarinterval" = {
+			port = 0xe48eb
+			active = 0
+			managed = 1
+			reset = 0
+			hide = 0
+			watching = 1
+		}
+	}
+
+	resource coalition = {
+		ID = 26369
+		type = resource
+		state = active
+		active count = 1
+		name = com.example.englishdaily
+	}
+
+	jetsam coalition = {
+		ID = 26370
+		type = jetsam
+		state = active
+		active count = 1
+		name = com.example.englishdaily
+	}
+
+	spawn type = background (5)
+	jetsam priority = 40
+	jetsam memory limit (active) = (unlimited)
+	jetsam memory limit (inactive) = (unlimited)
+	jetsamproperties category = daemon
+	jetsam thread limit = 32
+	cpumon = default
+	job state = exited
+	sanitizer flags = 0x0
+
+	properties = inferred program | managed LWCR
+}

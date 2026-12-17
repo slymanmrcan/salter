@@ -1,0 +1,5 @@
+/salter
+/dist/
+/macos/.build/
+*.app
+.DS_Store

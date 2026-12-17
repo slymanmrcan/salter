@@ -1,0 +1,505 @@
+ 1) "loginwindow" ASN:0x0-0x3003: 
+    bundleID="com.apple.loginwindow"
+    bundle path="/System/Library/CoreServices/loginwindow.app"
+    executable path="/System/Library/CoreServices/loginwindow.app/Contents/MacOS/loginwindow"
+    pid = 430 token=[sess=100021 pid=430 uid:0,0,4294967295 g:0,0 pV:990] type="UIElement" flavor=3 Version="3109.2.5" fileType="APPL" creator="lgnw" Arch=ARM64 
+    childASNs: ASN:0x0-0x2e02e: ASN:0x0-0x35035: ASN:0x0-0x37037: ASN:0x0-0x3a03a: ASN:0x0-0x3c03c: ASN:0x0-0x3e03e: ASN:0x0-0x3f03f: 
+    coalition: 402
+    loadedJobs:"com.rogueamoeba.arkaudiod" 
+    checkin time = 2026/12/09 18:27:42 ( 23 hours, 36 minutes, 36.5974 seconds ago )
+ 2) "WindowManager" ASN:0x0-0xb00b: 
+    bundleID="com.apple.WindowManager"
+    bundle path="/System/Library/CoreServices/WindowManager.app"
+    executable path="/System/Library/CoreServices/WindowManager.app/Contents/MacOS/WindowManager"
+    pid = 655 token=[sess=100021 pid=655 uid:501,501,501 g:20,20 pV:1620] !signalled type="UIElement" flavor=2 Version="462.1.41.404" fileType="APPL" creator="????" Arch=ARM64 
+    coalition: 678
+    checkin time = 2026/12/09 18:27:44 ( 23 hours, 36 minutes, 34.5991 seconds ago )
+ 3) "universalaccessd" ASN:0x0-0xc00c: 
+    bundleID=[ NULL ] 
+    bundle path="/usr/sbin/universalaccessd"
+    executable path="/usr/sbin/universalaccessd"
+    pid = 664 token=[sess=100021 pid=664 uid:501,501,501 g:20,20 pV:1617] !signalled type="BackgroundOnly" flavor=3 Version=[ NULL ]  fileType="????" creator="????" Arch=ARM64 
+    coalition: 696
+    checkin time = 2026/12/09 18:27:44 ( 23 hours, 36 minutes, 34.5733 seconds ago )
+ 4) "Duvar Kâğıdı" ASN:0x0-0x10010: 
+    bundleID="com.apple.wallpaper.agent"
+    bundle path="/System/Library/CoreServices/WallpaperAgent.app"
+    executable path="/System/Library/CoreServices/WallpaperAgent.app/Contents/MacOS/WallpaperAgent"
+    pid = 675 token=[sess=100021 pid=675 uid:501,501,501 g:20,20 pV:1657] type="UIElement" flavor=3 Version="313.1.14.401" fileType="APPL" Arch=ARM64 sandboxed 
+    coalition: 718  { 675 695 696 }
+    checkin time = 2026/12/09 18:27:44 ( 23 hours, 36 minutes, 34.214 seconds ago )
+ 5) "chronod" ASN:0x0-0x15015: 
+    bundleID="com.apple.chronod"
+    bundle path="/System/Library/PrivateFrameworks/ChronoCore.framework/Support/chronod"
+    executable path="/System/Library/PrivateFrameworks/ChronoCore.framework/Support/chronod"
+    pid = 684 token=[sess=100021 pid=684 uid:501,501,501 g:20,20 pV:1687] !signalled type="BackgroundOnly" flavor=2 Version="1" fileType="com.apple.product-type.tool" Arch=ARM64 sandboxed 
+    coalition: 736  { 684 795 837 856 2230 2275 2278 2279 2299 2308 2310 2311 2313 2328 2391 2397 }
+    checkin time = 2026/12/09 18:27:44 ( 23 hours, 36 minutes, 34.1034 seconds ago )
+ 6) "MenuBarAgent" ASN:0x0-0x17017: 
+    bundleID="com.apple.MenuBarAgent"
+    bundle path="/System/Library/CoreServices/MenuBarAgent.app"
+    executable path="/System/Library/CoreServices/MenuBarAgent.app/Contents/MacOS/MenuBarAgent"
+    pid = 683 token=[sess=100021 pid=683 uid:501,501,501 g:20,20 pV:1680] type="UIElement" flavor=2 Version="97.1.39.405" fileType="APPL" Arch=ARM64 sandboxed 
+    coalition: 734  { 683 23172 }
+    checkin time = 2026/12/09 18:27:44 ( 23 hours, 36 minutes, 33.8926 seconds ago )
+ 7) "ViewBridgeAuxiliary" ASN:0x0-0x18018: 
+    bundleID="com.apple.ViewBridgeAuxiliary"
+    bundle path="/System/Library/PrivateFrameworks/ViewBridge.framework/Versions/A/XPCServices/ViewBridgeAuxiliary.xpc"
+    executable path="/System/Library/PrivateFrameworks/ViewBridge.framework/Versions/A/XPCServices/ViewBridgeAuxiliary.xpc/Contents/MacOS/ViewBridgeAuxiliary"
+    pid = 718 token=[sess=100040 pid=718 uid:501,501,501 g:20,20 pV:1785] !signalled type="BackgroundOnly" flavor=2 Version=[ NULL ]  fileType="XPC!" creator="????" Arch=ARM64 
+    coalition: 794
+    checkin time = 2026/12/09 18:27:44 ( 23 hours, 36 minutes, 33.8477 seconds ago )
+ 8) "CoreLocationAgent" ASN:0x0-0x19019: 
+    bundleID="com.apple.CoreLocationAgent"
+    bundle path="/System/Library/CoreServices/CoreLocationAgent.app"
+    executable path="/System/Library/CoreServices/CoreLocationAgent.app/Contents/MacOS/CoreLocationAgent"
+    pid = 698 token=[sess=100021 pid=698 uid:501,501,501 g:20,20 pV:1725] type="UIElement" flavor=3 Version="3186.0.22" fileType="APPL" creator="????" Arch=ARM64 
+    coalition: 762
+    checkin time = 2026/12/09 18:27:45 ( 23 hours, 36 minutes, 33.3803 seconds ago )
+ 9) "Finder" ASN:0x0-0x1b01b: 
+    bundleID="com.apple.finder"
+    bundle path="/System/Library/CoreServices/Finder.app"
+    executable path="/System/Library/CoreServices/Finder.app/Contents/MacOS/Finder"
+    pid = 703 token=[sess=100021 pid=703 uid:501,501,501 g:20,20 pV:1747] type="Foreground" flavor=3 Version="1865.1.20" fileType="FNDR" creator="MACS" Arch=ARM64 
+    coalition: 772  { 703 717 21707 21731 21733 }
+    checkin time = 2026/12/09 18:27:45 ( 23 hours, 36 minutes, 33.3294 seconds ago )
+10) "SystemUIServer" ASN:0x0-0x1c01c: 
+    bundleID="com.apple.systemuiserver"
+    bundle path="/System/Library/CoreServices/SystemUIServer.app"
+    executable path="/System/Library/CoreServices/SystemUIServer.app/Contents/MacOS/SystemUIServer"
+    pid = 702 token=[sess=100021 pid=702 uid:501,501,501 g:20,20 pV:1737] type="UIElement" flavor=3 Version="555.1.4" fileType="APPL" creator="syui" Arch=ARM64 
+    coalition: 770
+    checkin time = 2026/12/09 18:27:45 ( 23 hours, 36 minutes, 33.328 seconds ago )
+11) "Dock" ASN:0x0-0x1d01d: 
+    bundleID="com.apple.dock"
+    bundle path="/System/Library/CoreServices/Dock.app"
+    executable path="/System/Library/CoreServices/Dock.app/Contents/MacOS/Dock"
+    pid = 699 token=[sess=100021 pid=699 uid:501,501,501 g:20,20 pV:1729] type="UIElement" flavor=4 Version="2571.1.32.402" fileType="APPL" creator="dock" Arch=ARM64 
+    childASNs: ASN:0x0-0x866866: 
+    coalition: 764  { 699 778 779 }
+    checkin time = 2026/12/09 18:27:45 ( 23 hours, 36 minutes, 33.3269 seconds ago )
+12) "QuickLookUIService (Finder)" ASN:0x0-0x1e01e: 
+    bundleID="com.apple.quicklook.QuickLookUIService"
+    bundle path="/System/Library/Frameworks/QuickLookUI.framework/Versions/A/XPCServices/QuickLookUIService.xpc"
+    executable path="/System/Library/Frameworks/QuickLookUI.framework/Versions/A/XPCServices/QuickLookUIService.xpc/Contents/MacOS/QuickLookUIService"
+    pid = 717 token=[sess=100021 pid=717 uid:501,501,501 g:20,20 pV:1777] type="BackgroundOnly" flavor=2 Version="1" fileType="XPC!" Arch=ARM64 sandboxed 
+    checkin time = 2026/12/09 18:27:45 ( 23 hours, 36 minutes, 33.3099 seconds ago )
+13) "Denetim Merkezi" ASN:0x0-0x1f01f: 
+    bundleID="com.apple.controlcenter"
+    bundle path="/System/Library/CoreServices/ControlCenter.app"
+    executable path="/System/Library/CoreServices/ControlCenter.app/Contents/MacOS/ControlCenter"
+    pid = 700 token=[sess=100021 pid=700 uid:501,501,501 g:20,20 pV:1734] type="UIElement" flavor=3 Version="1" fileType="APPL" creator="????" Arch=ARM64 
+    coalition: 766  { 700 23123 }
+    checkin time = 2026/12/09 18:27:45 ( 23 hours, 36 minutes, 33.3133 seconds ago )
+14) "Erişilebilirlik" ASN:0x0-0x20020: 
+    bundleID="com.apple.AccessibilityUIServer"
+    bundle path="/System/Library/CoreServices/AccessibilityUIServer.app"
+    executable path="/System/Library/CoreServices/AccessibilityUIServer.app/Contents/MacOS/AccessibilityUIServer"
+    pid = 712 token=[sess=100021 pid=712 uid:501,501,501 g:20,20 pV:1765] type="UIElement" flavor=3 Version="1" fileType="APPL" creator="????" Arch=ARM64 
+    coalition: 784
+    checkin time = 2026/12/09 18:27:45 ( 23 hours, 36 minutes, 33.3025 seconds ago )
+15) "sharingd" ASN:0x0-0x21021: 
+    bundleID="com.apple.sharingd"
+    bundle path="/usr/libexec/sharingd"
+    executable path="/usr/libexec/sharingd"
+    pid = 687 token=[sess=100021 pid=687 uid:501,501,501 g:20,20 pV:1695] !signalled type="BackgroundOnly" flavor=2 Version="2131.21.31.1.3" fileType="APPL" Arch=ARM64 sandboxed 
+    coalition: 742
+    checkin time = 2026/12/09 18:27:45 ( 23 hours, 36 minutes, 33.2087 seconds ago )
+16) "Dock Extra (Ghostty.app)" ASN:0x0-0x22022: 
+    bundleID="com.apple.dock.external.extra.arm64"
+    bundle path="/System/Library/CoreServices/Dock.app/Contents/XPCServices/com.apple.dock.external.extra.arm64.xpc"
+    executable path="/System/Library/CoreServices/Dock.app/Contents/XPCServices/com.apple.dock.external.extra.arm64.xpc/Contents/MacOS/com.apple.dock.external.extra.arm64"
+    pid = 778 token=[sess=100021 pid=778 uid:501,501,501 g:20,20 pV:1954] type="UIElement" flavor=3 Version="2571.1.32.402" fileType="XPC!" creator="????" Arch=ARM64 
+    checkin time = 2026/12/09 18:27:45 ( 23 hours, 36 minutes, 32.9273 seconds ago )
+17) "Dock Extra (ChatGPT.app)" ASN:0x0-0x23023: 
+    bundleID="com.apple.dock.external.extra.arm64"
+    bundle path="/System/Library/CoreServices/Dock.app/Contents/XPCServices/com.apple.dock.external.extra.arm64.xpc"
+    executable path="/System/Library/CoreServices/Dock.app/Contents/XPCServices/com.apple.dock.external.extra.arm64.xpc/Contents/MacOS/com.apple.dock.external.extra.arm64"
+    pid = 779 token=[sess=100021 pid=779 uid:501,501,501 g:20,20 pV:1953] type="UIElement" flavor=3 Version="2571.1.32.402" fileType="XPC!" creator="????" Arch=ARM64 
+    checkin time = 2026/12/09 18:27:45 ( 23 hours, 36 minutes, 32.9278 seconds ago )
+18) "Siri" ASN:0x0-0x24024: 
+    bundleID="com.apple.campo"
+    bundle path="/System/Applications/Siri AI.app"
+    executable path="/System/Applications/Siri AI.app/Contents/MacOS/Siri AI"
+    pid = 780 token=[sess=100021 pid=780 uid:501,501,501 g:20,20 pV:1959] type="UIElement" flavor=3 Version="3605.10.2.14.13" fileType="APPL" Arch=ARM64 sandboxed 
+    coalition: 886  { 780 20997 }
+    checkin time = 2026/12/09 18:27:45 ( 23 hours, 36 minutes, 32.8056 seconds ago )
+19) "Bildirim Merkezi" ASN:0x0-0x26026: 
+    bundleID="com.apple.notificationcenterui"
+    bundle path="/System/Library/CoreServices/NotificationCenter.app"
+    executable path="/System/Library/CoreServices/NotificationCenter.app/Contents/MacOS/NotificationCenter"
+    pid = 817 token=[sess=100021 pid=817 uid:501,501,501 g:20,20 pV:2061] type="UIElement" flavor=3 Version="1674.1.28.402" fileType="APPL" Arch=ARM64 sandboxed 
+    coalition: 945
+    checkin time = 2026/12/09 18:27:46 ( 23 hours, 36 minutes, 31.8457 seconds ago )
+20) "Wi-Fi" ASN:0x0-0x28028: 
+    bundleID="com.apple.wifi.WiFiAgent"
+    bundle path="/System/Library/CoreServices/WiFiAgent.app"
+    executable path="/System/Library/CoreServices/WiFiAgent.app/Contents/MacOS/WiFiAgent"
+    pid = 751 token=[sess=100021 pid=751 uid:501,501,501 g:20,20 pV:2133] type="UIElement" flavor=3 Version="19177.1" fileType="????" creator="????" Arch=ARM64 
+    coalition: 848
+    checkin time = 2026/12/09 18:27:47 ( 23 hours, 36 minutes, 31.0284 seconds ago )
+21) "com.apple.PressAndHold" ASN:0x0-0x29029: 
+    bundleID="com.apple.PressAndHold"
+    bundle path="/System/Library/Input Methods/PressAndHold.app/Contents/PlugIns/PAH_Extension.appex"
+    executable path="/System/Library/Input Methods/PressAndHold.app/Contents/PlugIns/PAH_Extension.appex/Contents/MacOS/PAH_Extension"
+    pid = 886 token=[sess=100021 pid=886 uid:501,501,501 g:20,20 pV:2260] type="BackgroundOnly" flavor=2 Version="65" fileType="APPL" creator="????" Arch=ARM64 sandboxed 
+    checkin time = 2026/12/09 18:27:49 ( 23 hours, 36 minutes, 29.6685 seconds ago )
+22) "CursorUIViewService" ASN:0x0-0x2a02a: 
+    bundleID="com.apple.TextInputUI.xpc.CursorUIViewService"
+    bundle path="/System/Library/PrivateFrameworks/TextInputUIMacHelper.framework/Versions/A/XPCServices/CursorUIViewService.xpc"
+    executable path="/System/Library/PrivateFrameworks/TextInputUIMacHelper.framework/Versions/A/XPCServices/CursorUIViewService.xpc/Contents/MacOS/CursorUIViewService"
+    pid = 986 token=[sess=100040 pid=986 uid:501,501,501 g:20,20 pV:2479] type="BackgroundOnly" flavor=2 Version="1" fileType="XPC!" creator="????" Arch=ARM64 
+    coalition: 1086
+    checkin time = 2026/12/09 18:27:51 ( 23 hours, 36 minutes, 26.916 seconds ago )
+23) "WeatherWidget" ASN:0x0-0x2b02b: 
+    bundleID="com.apple.weather.widget"
+    bundle path="/System/Applications/Weather.app/Contents/PlugIns/WeatherWidget.appex"
+    executable path="/System/Applications/Weather.app/Contents/PlugIns/WeatherWidget.appex/Contents/MacOS/WeatherWidget"
+    pid = 795 token=[sess=100021 pid=795 uid:501,501,501 g:20,20 pV:2119] !signalled type="BackgroundOnly" flavor=2 Version="1474.0.1" fileType="XPC!" Arch=ARM64 sandboxed 
+    checkin time = 2026/12/09 18:27:52 ( 23 hours, 36 minutes, 26.1333 seconds ago )
+24) "OrbStack" ASN:0x0-0x2e02e: 
+    bundleID="dev.kdrag0n.MacVirt"
+    bundle path="/Applications/OrbStack.app"
+    executable path="/Applications/OrbStack.app/Contents/MacOS/OrbStack"
+    pid = 1148 token=[sess=100021 pid=1148 uid:501,501,501 g:20,20 pV:2944] type="UIElement" flavor=3 Version="21124" fileType="APPL" creator="????" Arch=ARM64 
+    coalition: 1177  { 1148 1343 }
+    parentASN="loginwindow" ASN:0x0-0x3003: 
+    launch time =  2026/12/09 18:27:55 ( 23 hours, 36 minutes, 23.6375 seconds ago )
+    checkin time = 2026/12/09 18:27:56 ( 23 hours, 36 minutes, 22.6536 seconds ago )
+    launch to checkin time: 0.983877 seconds
+25) "TextInputMenuAgent" ASN:0x0-0x2f02f: 
+    bundleID="com.apple.TextInputMenuAgent"
+    bundle path="/System/Library/CoreServices/TextInputMenuAgent.app"
+    executable path="/System/Library/CoreServices/TextInputMenuAgent.app/Contents/MacOS/TextInputMenuAgent"
+    pid = 1136 token=[sess=100021 pid=1136 uid:501,501,501 g:20,20 pV:2849] type="UIElement" flavor=3 Version="306" fileType="APPL" creator="????" Arch=ARM64 
+    coalition: 1165
+    checkin time = 2026/12/09 18:27:55 ( 23 hours, 36 minutes, 23.6236 seconds ago )
+26) "AirPlay Ekran Yansıtma" ASN:0x0-0x31031: 
+    bundleID="com.apple.AirPlayUIAgent"
+    bundle path="/System/Library/CoreServices/AirPlayUIAgent.app"
+    executable path="/System/Library/CoreServices/AirPlayUIAgent.app/Contents/MacOS/AirPlayUIAgent"
+    pid = 1133 token=[sess=100021 pid=1133 uid:501,501,501 g:20,20 pV:2847] type="UIElement" flavor=3 Version="1005.13.5.1" fileType="APPL" creator="????" Arch=ARM64 sandboxed 
+    coalition: 1159
+    checkin time = 2026/12/09 18:27:55 ( 23 hours, 36 minutes, 23.6117 seconds ago )
+27) "Hammerspoon" ASN:0x0-0x35035: 
+    bundleID="org.hammerspoon.Hammerspoon"
+    bundle path="/Applications/Hammerspoon.app"
+    executable path="/Applications/Hammerspoon.app/Contents/MacOS/Hammerspoon"
+    pid = 1200 token=[sess=100021 pid=1200 uid:501,501,501 g:20,20 pV:2950] type="UIElement" flavor=3 Version="6936" fileType="APPL" creator="????" Arch=ARM64 
+    coalition: 1185
+    parentASN="loginwindow" ASN:0x0-0x3003: 
+    launch time =  2026/12/09 18:27:55 ( 23 hours, 36 minutes, 22.9677 seconds ago )
+    checkin time = 2026/12/09 18:27:56 ( 23 hours, 36 minutes, 22.6586 seconds ago )
+    launch to checkin time: 0.309137 seconds
+28) "Mac Mouse Fix Helper" ASN:0x0-0x36036: 
+    bundleID="com.nuebling.mac-mouse-fix.helper"
+    bundle path="/Applications/Mac Mouse Fix.app/Contents/Library/LoginItems/Mac Mouse Fix Helper.app"
+    executable path="/Applications/Mac Mouse Fix.app/Contents/Library/LoginItems/Mac Mouse Fix Helper.app/Contents/MacOS/Mac Mouse Fix Helper"
+    pid = 1119 token=[sess=100021 pid=1119 uid:501,501,501 g:20,20 pV:2943] type="UIElement" flavor=3 Version="24310" fileType="APPL" creator="????" Arch=ARM64 
+    coalition: 1133
+    checkin time = 2026/12/09 18:27:55 ( 23 hours, 36 minutes, 22.9305 seconds ago )
+29) "Codex Switcher" ASN:0x0-0x37037: 
+    bundleID="com.golps.codex-switcher"
+    bundle path="/Applications/Codex Switcher.app"
+    executable path="/Applications/Codex Switcher.app/Contents/MacOS/CodexSwitcher"
+    pid = 1201 token=[sess=100021 pid=1201 uid:501,501,501 g:20,20 pV:2953] type="UIElement" flavor=3 Version="3" fileType="APPL" creator="????" Arch=ARM64 
+    coalition: 1187
+    parentASN="loginwindow" ASN:0x0-0x3003: 
+    launch time =  2026/12/09 18:27:55 ( 23 hours, 36 minutes, 22.9113 seconds ago )
+    checkin time = 2026/12/09 18:27:55 ( 23 hours, 36 minutes, 22.8415 seconds ago )
+    launch to checkin time: 0.0697489 seconds
+30) "MonitorControl" ASN:0x0-0x3a03a: 
+    bundleID="app.monitorcontrol.MonitorControl"
+    bundle path="/Applications/MonitorControl.app"
+    executable path="/Applications/MonitorControl.app/Contents/MacOS/MonitorControl"
+    pid = 1205 token=[sess=100021 pid=1205 uid:501,501,501 g:20,20 pV:2965] type="UIElement" flavor=3 Version="7152" fileType="APPL" creator="????" Arch=ARM64 
+    coalition: 1195
+    parentASN="loginwindow" ASN:0x0-0x3003: 
+    launch time =  2026/12/09 18:27:55 ( 23 hours, 36 minutes, 22.7893 seconds ago )
+    checkin time = 2026/12/09 18:27:56 ( 23 hours, 36 minutes, 22.5835 seconds ago )
+    launch to checkin time: 0.205829 seconds
+31) "BetterCmdTab" ASN:0x0-0x3c03c: 
+    bundleID="pro.bettercmdtab.BetterCmdTab"
+    bundle path="/Applications/BetterCmdTab.app"
+    executable path="/Applications/BetterCmdTab.app/Contents/MacOS/BetterCmdTab"
+    pid = 1209 token=[sess=100021 pid=1209 uid:501,501,501 g:20,20 pV:2977] type="UIElement" flavor=3 Version="20260813144806" fileType="APPL" creator="????" Arch=ARM64 
+    coalition: 1199
+    parentASN="loginwindow" ASN:0x0-0x3003: 
+    launch time =  2026/12/09 18:27:56 ( 23 hours, 36 minutes, 22.6756 seconds ago )
+    checkin time = 2026/12/09 18:27:56 ( 23 hours, 36 minutes, 22.5045 seconds ago )
+    launch to checkin time: 0.171061 seconds
+32) "Itsycal" ASN:0x0-0x3e03e: 
+    bundleID="com.mowglii.ItsycalApp"
+    bundle path="/Applications/Itsycal.app"
+    executable path="/Applications/Itsycal.app/Contents/MacOS/Itsycal"
+    pid = 1211 token=[sess=100021 pid=1211 uid:501,501,501 g:20,20 pV:2987] type="UIElement" flavor=3 Version="7008" fileType="APPL" creator="????" Arch=ARM64 
+    coalition: 1203
+    parentASN="loginwindow" ASN:0x0-0x3003: 
+    launch time =  2026/12/09 18:27:56 ( 23 hours, 36 minutes, 22.5801 seconds ago )
+    checkin time = 2026/12/09 18:27:56 ( 23 hours, 36 minutes, 22.3567 seconds ago )
+    launch to checkin time: 0.223414 seconds
+33) "DockDoor" ASN:0x0-0x3f03f: 
+    bundleID="com.ethanbills.DockDoor"
+    bundle path="/Applications/DockDoor.app"
+    executable path="/Applications/DockDoor.app/Contents/MacOS/DockDoor"
+    pid = 1215 token=[sess=100021 pid=1215 uid:501,501,501 g:20,20 pV:2993] type="UIElement" flavor=3 Version="1.41.0" fileType="APPL" creator="????" Arch=ARM64 
+    coalition: 1205  { 1215 21711 23044 }
+    parentASN="loginwindow" ASN:0x0-0x3003: 
+    launch time =  2026/12/09 18:27:56 ( 23 hours, 36 minutes, 22.4838 seconds ago )
+    checkin time = 2026/12/09 18:27:56 ( 23 hours, 36 minutes, 22.235 seconds ago )
+    launch to checkin time: 0.248817 seconds
+34) "Karabiner-Core-Service" ASN:0x0-0x4a04a: 
+    bundleID="org.pqrs.Karabiner-Core-Service"
+    bundle path="/Applications/Karabiner-Elements.app/Contents/Helpers/Karabiner-Core-Service.app"
+    executable path="/Applications/Karabiner-Elements.app/Contents/Helpers/Karabiner-Core-Service.app/Contents/MacOS/Karabiner-Core-Service"
+    pid = 1134 token=[sess=100021 pid=1134 uid:501,501,501 g:20,20 pV:2851] type="UIElement" flavor=3 Version="17.0.0" fileType="APPL" creator="????" Arch=ARM64 
+    coalition: 1161
+    checkin time = 2026/12/09 18:28:03 ( 23 hours, 36 minutes, 15.4071 seconds ago )
+35) "Karabiner-Console-User-Server" ASN:0x0-0x4c04c: 
+    bundleID="org.pqrs.Karabiner-Console-User-Server"
+    bundle path="/Applications/Karabiner-Elements.app/Contents/Helpers/Karabiner-Console-User-Server.app"
+    executable path="/Applications/Karabiner-Elements.app/Contents/Helpers/Karabiner-Console-User-Server.app/Contents/MacOS/Karabiner-Console-User-Server"
+    pid = 1131 token=[sess=100021 pid=1131 uid:501,501,501 g:20,20 pV:2929] type="UIElement" flavor=3 Version="17.0.0" fileType="APPL" creator="????" Arch=ARM64 
+    coalition: 1155
+    checkin time = 2026/12/09 18:28:03 ( 23 hours, 36 minutes, 14.8795 seconds ago )
+36) "Shortcuts Events" ASN:0x0-0x59059: 
+    bundleID="com.apple.shortcuts.events"
+    bundle path="/System/Library/CoreServices/Shortcuts Events.app"
+    executable path="/System/Library/CoreServices/Shortcuts Events.app/Contents/MacOS/Shortcuts Events"
+    pid = 1941 token=[sess=100021 pid=1941 uid:501,501,501 g:20,20 pV:4641] type="UIElement" flavor=3 Version="1" fileType="APPL" Arch=ARM64 sandboxed 
+    coalition: 1293
+    launch time =  2026/12/09 18:28:15 ( 23 hours, 36 minutes, 2.83113 seconds ago )
+    checkin time = 2026/12/09 18:28:15 ( 23 hours, 36 minutes, 2.80381 seconds ago )
+    launch to checkin time: 0.0273318 seconds
+37) "Deskflow" ASN:0x0-0x5f05f: 
+    bundleID="org.deskflow.deskflow"
+    bundle path="/Applications/Deskflow.app"
+    executable path="/Applications/Deskflow.app/Contents/MacOS/Deskflow"
+    pid = 2130 token=[sess=100021 pid=2130 uid:501,501,501 g:20,20 pV:4929] type="UIElement" flavor=3 Version="1.27.0.0" fileType="APPL" creator="????" Arch=ARM64 
+    coalition: 1317  { 2130 2203 2205 }
+    launch time =  2026/12/09 18:28:26 ( 23 hours, 35 minutes, 52.107 seconds ago )
+    checkin time = 2026/12/09 18:28:26 ( 23 hours, 35 minutes, 51.8495 seconds ago )
+    launch to checkin time: 0.257595 seconds
+38) "Deskflow" ASN:0x0-0x60060: 
+    bundleID="org.deskflow.deskflow"
+    bundle path="/Applications/Deskflow.app"
+    executable path="/Applications/Deskflow.app/Contents/MacOS/deskflow-core"
+    pid = 2203 token=[sess=100021 pid=2203 uid:501,501,501 g:20,20 pV:5018] type="BackgroundOnly" flavor=3 Version="1.27.0.0" fileType="APPL" creator="????" Arch=ARM64 
+    checkin time = 2026/12/09 18:28:27 ( 23 hours, 35 minutes, 51.0403 seconds ago )
+39) "AutoFill (Deskflow)" ASN:0x0-0x61061: 
+    bundleID="com.apple.SafariPlatformSupport.Helper"
+    bundle path="/System/Volumes/Preboot/Cryptexes/OS/System/Library/PrivateFrameworks/SafariPlatformSupport.framework/Versions/A/XPCServices/com.apple.SafariPlatformSupport.Helper.xpc"
+    executable path="/System/Volumes/Preboot/Cryptexes/OS/System/Library/PrivateFrameworks/SafariPlatformSupport.framework/Versions/A/XPCServices/com.apple.SafariPlatformSupport.Helper.xpc/Contents/MacOS/com.apple.SafariPlatformSupport.Helper"
+    pid = 2205 token=[sess=100021 pid=2205 uid:501,501,501 g:20,20 pV:5023] type="BackgroundOnly" flavor=2 Version="22625.2.8.11.9" fileType="XPC!" Arch=ARM64 sandboxed 
+    checkin time = 2026/12/09 18:28:27 ( 23 hours, 35 minutes, 50.7542 seconds ago )
+40) "SimulatorTrampoline" ASN:0x0-0x70070: 
+    bundleID="com.apple.CoreSimulator.SimulatorTrampoline"
+    bundle path="/Library/Developer/PrivateFrameworks/CoreSimulator.framework/Versions/A/XPCServices/SimulatorTrampoline.xpc"
+    executable path="/Library/Developer/PrivateFrameworks/CoreSimulator.framework/Versions/A/XPCServices/SimulatorTrampoline.xpc/Contents/MacOS/SimulatorTrampoline"
+    pid = 3189 token=[sess=100040 pid=3189 uid:501,501,501 g:20,20 pV:7495] type="BackgroundOnly" flavor=3 Version="1174.21" fileType="XPC!" creator="????" Arch=ARM64 
+    coalition: 2046
+    checkin time = 2026/12/09 18:53:13 ( 23 hours, 11 minutes, 4.80909 seconds ago )
+41) "com.apple.CoreSimulator.CoreSimulatorService" ASN:0x0-0x71071: 
+    bundleID="com.apple.CoreSimulator.CoreSimulatorService"
+    bundle path="/Library/Developer/PrivateFrameworks/CoreSimulator.framework/Versions/A/XPCServices/com.apple.CoreSimulator.CoreSimulatorService.xpc"
+    executable path="/Library/Developer/PrivateFrameworks/CoreSimulator.framework/Versions/A/XPCServices/com.apple.CoreSimulator.CoreSimulatorService.xpc/Contents/MacOS/com.apple.CoreSimulator.CoreSimulatorService"
+    pid = 3172 token=[sess=100040 pid=3172 uid:501,501,501 g:20,20 pV:7451] type="BackgroundOnly" flavor=3 Version="1174.21" fileType="XPC!" creator="????" Arch=ARM64 
+    coalition: 2040
+    loadedJobs:"com.apple.CoreSimulator.simdiskimaged" 
+    checkin time = 2026/12/09 18:53:13 ( 23 hours, 11 minutes, 4.7892 seconds ago )
+42) "UserNotificationCenter" ASN:0x0-0x2fc2fc: 
+    bundleID="com.apple.UserNotificationCenter"
+    bundle path="/System/Library/CoreServices/UserNotificationCenter.app"
+    executable path="/System/Library/CoreServices/UserNotificationCenter.app/Contents/MacOS/UserNotificationCenter"
+    pid = 55273 token=[sess=100021 pid=55273 uid:501,501,501 g:20,20 pV:103407] type="UIElement" flavor=3 Version="82" fileType="APPL" creator="uncx" Arch=ARM64 
+    coalition: 14905
+    checkin time = 2026/12/10 00:39:20 ( 17 hours, 24 minutes, 58.3952 seconds ago )
+43) "Claude" ASN:0x0-0x829829: (in front) 
+    bundleID="com.anthropic.claudefordesktop"
+    bundle path="/Applications/Claude.app"
+    executable path="/Applications/Claude.app/Contents/MacOS/Claude"
+    pid = 84284 token=[sess=100021 pid=84284 uid:501,501,501 g:20,20 pV:157398] type="Foreground" flavor=3 Version="18.57950.2" fileType="APPL" creator="????" Arch=ARM64 
+    coalition: 17658  { 4546 8222 8223 11708 11709 11751 11981 12409 12900 12901 12957 20959 21454 21742 21815 21869 22734 22735 22736 22756 22757 22777 23295 23846 23847 84284 84293 84294 84295 84324 84425 89682 89683 89771 91013 91014 }    relatedCoalitionIDs: ( 9309)
+    loadedJobs:"com.fanpulse.helper" 
+    launch time =  2026/12/10 02:02:16 ( 16 hours, 2 minutes, 2.42849 seconds ago )
+    checkin time = 2026/12/10 02:02:17 ( 16 hours, 2 minutes, 1.0304 seconds ago )
+    launch to checkin time: 1.3981 seconds
+44) "Claude Helper" ASN:0x0-0x84a84a: 
+    bundleID="com.anthropic.claudefordesktop.helper"
+    bundle path="/Applications/Claude.app/Contents/Frameworks/Claude Helper.app"
+    executable path="/Applications/Claude.app/Contents/Frameworks/Claude Helper.app/Contents/MacOS/Claude Helper"
+    pid = 89683 token=[sess=100021 pid=89683 uid:501,501,501 g:20,20 pV:167417] type="UIElement" flavor=3 Version="18.57950.2" fileType="APPL" creator="????" Arch=ARM64 
+    checkin time = 2026/12/10 02:49:52 ( 15 hours, 14 minutes, 26.5292 seconds ago )
+45) "Open and Save Panel Service (Claude)" ASN:0x0-0x855855: 
+    bundleID="com.apple.appkit.xpc.openAndSavePanelService"
+    bundle path="/System/Library/Frameworks/AppKit.framework/Versions/C/XPCServices/com.apple.appkit.xpc.openAndSavePanelService.xpc"
+    executable path="/System/Library/Frameworks/AppKit.framework/Versions/C/XPCServices/com.apple.appkit.xpc.openAndSavePanelService.xpc/Contents/MacOS/com.apple.appkit.xpc.openAndSavePanelService"
+    pid = 89771 token=[sess=100021 pid=89771 uid:501,501,501 g:20,20 pV:167634] type="BackgroundOnly" flavor=2 Version="1" fileType="XPC!" creator="????" Arch=ARM64 
+    checkin time = 2026/12/10 02:50:22 ( 15 hours, 13 minutes, 56.2923 seconds ago )
+46) "Brave Browser" ASN:0x0-0x866866: 
+    bundleID="com.brave.Browser"
+    bundle path="/Applications/Brave Browser.app"
+    executable path="/Applications/Brave Browser.app/Contents/MacOS/Brave Browser"
+    pid = 90434 token=[sess=100021 pid=90434 uid:501,501,501 g:20,20 pV:169299] type="Foreground" flavor=3 Version="201.63" fileType="APPL" creator="Cr24" Arch=ARM64 
+    coalition: 18785  { 4847 13550 13601 13916 18138 18503 18603 18608 18635 18772 18892 18998 19129 19289 20212 20274 20679 20789 20861 21456 22422 22808 22891 23054 23061 23102 23103 23120 23167 23173 23234 23237 23238 23239 23291 23795 23812 90434 90436 90449 90450 90454 90475 90492 90495 90500 90517 90525 90531 90532 90540 }
+    parentASN="Dock" ASN:0x0-0x1d01d: 
+    launch time =  2026/12/10 03:02:11 ( 15 hours, 2 minutes, 6.72613 seconds ago )
+    checkin time = 2026/12/10 03:02:12 ( 15 hours, 2 minutes, 6.58589 seconds ago )
+    launch to checkin time: 0.140245 seconds
+47) "Otomatik Doldur (Brave Browser)" ASN:0x0-0x86a86a: 
+    bundleID="com.apple.SafariPlatformSupport.Helper"
+    bundle path="/System/Volumes/Preboot/Cryptexes/OS/System/Library/PrivateFrameworks/SafariPlatformSupport.framework/Versions/A/XPCServices/com.apple.SafariPlatformSupport.Helper.xpc"
+    executable path="/System/Volumes/Preboot/Cryptexes/OS/System/Library/PrivateFrameworks/SafariPlatformSupport.framework/Versions/A/XPCServices/com.apple.SafariPlatformSupport.Helper.xpc/Contents/MacOS/com.apple.SafariPlatformSupport.Helper"
+    pid = 90495 token=[sess=100021 pid=90495 uid:501,501,501 g:20,20 pV:169434] type="BackgroundOnly" flavor=2 Version="22625.2.8.11.9" fileType="XPC!" Arch=ARM64 sandboxed 
+    checkin time = 2026/12/10 03:02:13 ( 15 hours, 2 minutes, 5.02221 seconds ago )
+48) "Brave Browser Helper (Aperitif)" ASN:0x0-0x86c86c: 
+    bundleID="com.brave.Browser.helper"
+    bundle path="/Applications/Brave Browser.app/Contents/Frameworks/Brave Browser Framework.framework/Versions/159.1.101.63/Helpers/Brave Browser Helper (Aperitif).app"
+    executable path="/Applications/Brave Browser.app/Contents/Frameworks/Brave Browser Framework.framework/Versions/159.1.101.63/Helpers/Brave Browser Helper (Aperitif).app/Contents/MacOS/Brave Browser Helper (Aperitif)"
+    pid = 90532 token=[sess=100021 pid=90532 uid:501,501,501 g:20,20 pV:169513] type="UIElement" flavor=3 Version="201.63" fileType="APPL" creator="????" Arch=ARM64 
+    checkin time = 2026/12/10 03:02:22 ( 15 hours, 1 minutes, 55.8475 seconds ago )
+49) "AuthenticationServicesHelper (Brave Browser)" ASN:0x0-0x973973: 
+    bundleID="com.apple.AuthenticationServices.Helper"
+    bundle path="/System/Library/Frameworks/AuthenticationServices.framework/Versions/A/XPCServices/com.apple.AuthenticationServices.Helper.xpc"
+    executable path="/System/Volumes/Preboot/Cryptexes/OS/System/Library/Frameworks/AuthenticationServices.framework/Versions/A/XPCServices/com.apple.AuthenticationServices.Helper.xpc/Contents/MacOS/com.apple.AuthenticationServices.Helper"
+    pid = 4847 token=[sess=100021 pid=4847 uid:501,501,501 g:20,20 pV:200023] type="BackgroundOnly" flavor=2 Version="1" fileType="XPC!" creator="????" Arch=ARM64 
+    checkin time = 2026/12/10 06:01:51 ( 12 hours, 2 minutes, 26.9917 seconds ago )
+50) "Kestirmeler" ASN:0x0-0x97a97a: 
+    bundleID="com.apple.WorkflowKit.ShortcutsViewService"
+    bundle path="/System/Library/PrivateFrameworks/WorkflowKit.framework/XPCServices/ShortcutsViewService.xpc"
+    executable path="/System/Library/PrivateFrameworks/WorkflowKit.framework/XPCServices/ShortcutsViewService.xpc/Contents/MacOS/ShortcutsViewService"
+    pid = 7414 token=[sess=100040 pid=7414 uid:501,501,501 g:20,20 pV:206104] type="UIElement" flavor=3 Version="1" fileType="XPC!" Arch=ARM64 sandboxed 
+    coalition: 1315
+    checkin time = 2026/12/10 06:46:12 ( 11 hours, 18 minutes, 6.04544 seconds ago )
+51) "CoreServicesUIAgent" ASN:0x0-0x997997: 
+    bundleID="com.apple.coreservices.uiagent"
+    bundle path="/System/Library/CoreServices/CoreServicesUIAgent.app"
+    executable path="/System/Library/CoreServices/CoreServicesUIAgent.app/Contents/MacOS/CoreServicesUIAgent"
+    pid = 19676 token=[sess=100021 pid=19676 uid:501,501,501 g:20,20 pV:234342] type="UIElement" flavor=3 Version="369" fileType="????" creator="????" Arch=ARM64 
+    coalition: 694
+    checkin time = 2026/12/10 16:08:29 ( 1 hours, 55 minutes,  48.79 seconds ago )
+52) "Raycast" ASN:0x0-0x999999: 
+    bundleID="com.raycast.macos"
+    bundle path="/Applications/Raycast.app"
+    executable path="/Applications/Raycast.app/Contents/MacOS/Raycast"
+    pid = 19978 token=[sess=100021 pid=19978 uid:501,501,501 g:20,20 pV:235153] type="UIElement" flavor=3 Version="0" fileType="APPL" creator="????" Arch=ARM64 
+    coalition: 26611  { 19978 19991 19998 20001 20004 20010 20014 }  relatedChildASNs: ( ASN:0x0-0x59059:, ASN:0x0-0x5f05f:)
+
+    launch time =  2026/12/10 16:29:46 ( 1 hours, 34 minutes, 32.2111 seconds ago )
+    checkin time = 2026/12/10 16:29:47 ( 1 hours, 34 minutes, 30.9165 seconds ago )
+    launch to checkin time: 1.29459 seconds
+53) "Raycast Networking" ASN:0x0-0x99a99a: 
+    bundleID="com.apple.WebKit.Networking"
+    bundle path="/System/Volumes/Preboot/Cryptexes/OS/System/Library/Frameworks/WebKit.framework/Versions/A/XPCServices/com.apple.WebKit.Networking.xpc"
+    executable path="/System/Volumes/Preboot/Cryptexes/OS/System/Library/Frameworks/WebKit.framework/Versions/A/XPCServices/com.apple.WebKit.Networking.xpc/Contents/MacOS/com.apple.WebKit.Networking"
+    pid = 20001 token=[sess=100021 pid=20001 uid:501,501,501 g:20,20 pV:235209] !cgsConnection !signalled type="UIElement" flavor=[ NULL ]  Version="22625.2.8.11.9" fileType="XPC!" creator="????" Arch=ARM64 sandboxed 
+    checkin time = 2026/12/10 16:29:48 ( 1 hours, 34 minutes, 30.3949 seconds ago )
+54) "Raycast Graphics and Media" ASN:0x0-0x99b99b: 
+    bundleID="com.apple.WebKit.GPU"
+    bundle path="/System/Volumes/Preboot/Cryptexes/OS/System/Library/Frameworks/WebKit.framework/Versions/A/XPCServices/com.apple.WebKit.GPU.xpc"
+    executable path="/System/Volumes/Preboot/Cryptexes/OS/System/Library/Frameworks/WebKit.framework/Versions/A/XPCServices/com.apple.WebKit.GPU.xpc/Contents/MacOS/com.apple.WebKit.GPU"
+    pid = 19991 token=[sess=100021 pid=19991 uid:501,501,501 g:20,20 pV:235186] !cgsConnection !signalled type="UIElement" flavor=[ NULL ]  Version="22625.2.8.11.9" fileType="XPC!" creator="????" Arch=ARM64 sandboxed 
+    checkin time = 2026/12/10 16:29:48 ( 1 hours, 34 minutes, 30.3061 seconds ago )
+55) "Raycast Main" ASN:0x0-0x99c99c: 
+    bundleID="com.apple.WebKit.WebContent"
+    bundle path=[ NULL ] 
+    executable path="com.apple.WebKit.WebContent"
+    pid = 19998 token=[sess=100021 pid=19998 uid:501,501,501 g:20,20 pV:235200] !cgsConnection !signalled type="UIElement" flavor=[ NULL ]  Version="22625.2.8.11.9" fileType="XPC!" creator="????" Arch=ARM64 
+    checkin time = 2026/12/10 16:29:48 ( 1 hours, 34 minutes, 30.2698 seconds ago )
+56) "Raycast Backend" ASN:0x0-0x99e99e: 
+    bundleID=[ NULL ] 
+    bundle path="/Users/testuser/Library/Application Support/com.raycast.macos/node/runtime/node-v26.13.1-darwin-arm64/bin/node"
+    executable path="/Users/testuser/Library/Application Support/com.raycast.macos/node/runtime/node-v26.13.1-darwin-arm64/bin/node"
+    pid = 20004 token=[sess=100021 pid=20004 uid:501,501,501 g:20,20 pV:235217] !cgsConnection !signalled type="BackgroundOnly" flavor=[ NULL ]  Version=[ NULL ]  Arch=ARM64 
+    checkin time = 2026/12/10 16:29:49 ( 1 hours, 34 minutes, 29.2985 seconds ago )
+57) "Siri" ASN:0x0-0x9a49a4: 
+    bundleID="com.apple.Siri"
+    bundle path="/System/Library/CoreServices/Siri.app"
+    executable path="/System/Library/CoreServices/Siri.app/Contents/MacOS/Siri"
+    pid = 20565 token=[sess=100021 pid=20565 uid:501,501,501 g:20,20 pV:236722] type="UIElement" flavor=3 Version="3605.25.1.14.2" fileType="APPL" creator="????" Arch=ARM64 sandboxed 
+    coalition: 1143  { 20565 20644 }    relatedCoalitionIDs: ( 1143)  relatedCoalitionPIDs: ( 20565, 20644)
+    checkin time = 2026/12/10 17:03:23 ( 1 hours, 54.7653 seconds ago )
+58) "SiriNCService" ASN:0x0-0x9a59a5: 
+    bundleID="com.apple.SiriNCService"
+    bundle path="/System/Library/CoreServices/Siri.app/Contents/XPCServices/SiriNCService.xpc"
+    executable path="/System/Library/CoreServices/Siri.app/Contents/XPCServices/SiriNCService.xpc/Contents/MacOS/SiriNCService"
+    pid = 20644 token=[sess=100021 pid=20644 uid:501,501,501 g:20,20 pV:236946] type="BackgroundOnly" flavor=2 Version="3605.25.1.14.2" fileType="XPC!" creator="????" Arch=ARM64 sandboxed 
+    checkin time = 2026/12/10 17:04:27 ( 59 minutes, 51.6572 seconds ago )
+59) "AuthenticationServicesAgent" ASN:0x0-0x9a69a6: 
+    bundleID="com.apple.AuthenticationServicesCore.AuthenticationServicesAgent"
+    bundle path="/System/Volumes/Preboot/Cryptexes/App/usr/libexec/AuthenticationServicesAgent"
+    executable path="/System/Volumes/Preboot/Cryptexes/App/usr/libexec/AuthenticationServicesAgent"
+    pid = 20760 token=[sess=100021 pid=20760 uid:501,501,501 g:20,20 pV:237265] !cgsConnection !signalled type="BackgroundOnly" flavor=3 Version="22625.2.8.11.9" fileType="BNDL" Arch=ARM64 sandboxed 
+    coalition: 1088
+    checkin time = 2026/12/10 17:16:32 ( 47 minutes, 46.2417 seconds ago )
+60) "OSDUIHelper" ASN:0x0-0x9a79a7: 
+    bundleID="com.apple.OSDUIHelper"
+    bundle path="/System/Library/CoreServices/OSDUIHelper.app"
+    executable path="/System/Library/CoreServices/OSDUIHelper.app/Contents/MacOS/OSDUIHelper"
+    pid = 20966 token=[sess=100021 pid=20966 uid:501,501,501 g:20,20 pV:237845] type="UIElement" flavor=3 Version="1" fileType="APPL" creator="????" Arch=ARM64 sandboxed 
+    coalition: 2662
+    checkin time = 2026/12/10 17:29:40 ( 34 minutes, 38.2519 seconds ago )
+61) "BackgroundTaskManagementAgent" ASN:0x0-0x9a99a9: 
+    bundleID="com.apple.backgroundtaskmanagement.agent"
+    bundle path="/System/Library/PrivateFrameworks/BackgroundTaskManagement.framework/Support/BackgroundTaskManagementAgent.app"
+    executable path="/System/Library/PrivateFrameworks/BackgroundTaskManagement.framework/Support/BackgroundTaskManagementAgent.app/Contents/MacOS/BackgroundTaskManagementAgent"
+    pid = 21347 token=[sess=100021 pid=21347 uid:501,501,501 g:20,20 pV:238621] type="UIElement" flavor=3 Version="1" fileType="APPL" creator="????" Arch=ARM64 
+    coalition: 720
+    checkin time = 2026/12/10 17:30:14 ( 34 minutes, 4.13786 seconds ago )
+62) "FanPulse" ASN:0x0-0x9aa9aa: 
+    bundleID="com.fanpulse.app"
+    bundle path="/Applications/FanPulse.app"
+    executable path="/Applications/FanPulse.app/Contents/MacOS/FanPulse"
+    pid = 21421 token=[sess=100021 pid=21421 uid:501,501,501 g:20,20 pV:238775] type="UIElement" flavor=3 Version="8" fileType="APPL" creator="????" Arch=ARM64 
+    coalition: 27215  { 21421 21424 }
+    launch time =  2026/12/10 17:30:34 ( 33 minutes, 44.0617 seconds ago )
+    checkin time = 2026/12/10 17:30:34 ( 33 minutes, 43.7742 seconds ago )
+    launch to checkin time: 0.287579 seconds
+63) "Single Sign-On" ASN:0x0-0x9ab9ab: 
+    bundleID="com.apple.AppSSOAgent"
+    bundle path="/System/Library/PrivateFrameworks/AppSSO.framework/Support/AppSSOAgent.app"
+    executable path="/System/Library/PrivateFrameworks/AppSSO.framework/Support/AppSSOAgent.app/Contents/MacOS/AppSSOAgent"
+    pid = 21635 token=[sess=100021 pid=21635 uid:501,501,501 g:20,20 pV:239322] type="UIElement" flavor=3 Version="1" fileType="APPL" Arch=ARM64 sandboxed 
+    coalition: 780
+    checkin time = 2026/12/10 17:33:30 ( 30 minutes, 48.6086 seconds ago )
+64) "AppSSODaemon" ASN:0x0-0x9ac9ac: 
+    bundleID=[ NULL ] 
+    bundle path="/System/Library/PrivateFrameworks/AppSSO.framework/Support/AppSSODaemon"
+    executable path="/System/Library/PrivateFrameworks/AppSSO.framework/Support/AppSSODaemon"
+    pid = 21638 token=[sess=100020 pid=21638 uid:0,0,4294967295 g:0,0 pV:239331] type="BackgroundOnly" flavor=3 Version=[ NULL ]  Arch=ARM64 sandboxed 
+    coalition: 800
+    checkin time = 2026/12/10 17:33:30 ( 30 minutes, 48.5182 seconds ago )
+65) "Anahtar Zinciri Grubu Bildirimi" ASN:0x0-0x9ad9ad: 
+    bundleID="com.apple.security.Keychain-Circle-Notification"
+    bundle path="/System/Library/CoreServices/Keychain Circle Notification.app"
+    executable path="/System/Library/CoreServices/Keychain Circle Notification.app/Contents/MacOS/Keychain Circle Notification"
+    pid = 21650 token=[sess=100021 pid=21650 uid:501,501,501 g:20,20 pV:239364] type="UIElement" flavor=3 Version="62460.40.78" fileType="APPL" creator="????" Arch=ARM64 
+    coalition: 1326    relatedCoalitionIDs: ( 1326)  relatedCoalitionPIDs: ( 21650)
+    checkin time = 2026/12/10 17:33:40 ( 30 minutes, 38.5535 seconds ago )
+66) "talagentd" ASN:0x0-0x9ae9ae: 
+    bundleID="com.apple.talagent"
+    bundle path="/System/Library/CoreServices/talagentd"
+    executable path="/System/Library/CoreServices/talagentd"
+    pid = 21708 token=[sess=100021 pid=21708 uid:501,501,501 g:20,20 pV:239528] type="UIElement" flavor=2 Version="255" fileType="APPL" creator="????" Arch=ARM64 sandboxed 
+    coalition: 746
+    checkin time = 2026/12/10 17:35:43 ( 28 minutes, 35.0418 seconds ago )
+67) "GamePolicyAgent" ASN:0x0-0x9b09b0: 
+    bundleID=[ NULL ] 
+    bundle path="/usr/libexec/GamePolicyAgent"
+    executable path="/usr/libexec/GamePolicyAgent"
+    pid = 22675 token=[sess=100021 pid=22675 uid:501,501,501 g:20,20 pV:241392] type="BackgroundOnly" flavor=3 Version=[ NULL ]  fileType="????" creator="????" Arch=ARM64 
+    coalition: 1361
+    checkin time = 2026/12/10 17:40:51 ( 23 minutes, 27.0149 seconds ago )
+68) "QuickLookUIService (Open and Save Panel Service (Claude))" ASN:0x0-0x9b19b1: 
+    bundleID="com.apple.quicklook.QuickLookUIService"
+    bundle path="/System/Library/Frameworks/QuickLookUI.framework/Versions/A/XPCServices/QuickLookUIService.xpc"
+    executable path="/System/Library/Frameworks/QuickLookUI.framework/Versions/A/XPCServices/QuickLookUIService.xpc/Contents/MacOS/QuickLookUIService"
+    pid = 22734 token=[sess=100021 pid=22734 uid:501,501,501 g:20,20 pV:241536] type="BackgroundOnly" flavor=2 Version="1" fileType="XPC!" Arch=ARM64 sandboxed 
+    checkin time = 2026/12/10 17:41:36 ( 22 minutes, 41.9369 seconds ago )
+69) "UIKitSystem" ASN:0x0-0x9b29b2: 
+    bundleID="com.apple.UIKitSystemApp"
+    bundle path="/System/Library/CoreServices/UIKitSystem.app"
+    executable path="/System/Library/CoreServices/UIKitSystem.app/Contents/MacOS/UIKitSystem"
+    pid = 23125 token=[sess=100021 pid=23125 uid:501,501,501 g:20,20 pV:242519] type="BackgroundOnly" flavor=2 Version="621" fileType="APPL" creator="????" Arch=ARM64 
+    coalition: 955
+    checkin time = 2026/12/10 17:51:16 ( 13 minutes, 2.32647 seconds ago )

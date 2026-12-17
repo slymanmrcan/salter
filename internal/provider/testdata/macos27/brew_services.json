@@ -1,0 +1,37 @@
+[
+  {
+    "name": "caddy",
+    "status": "started",
+    "user": "testuser",
+    "file": "/Users/testuser/Library/LaunchAgents/sh.brew.caddy.plist",
+    "exit_code": null
+  },
+  {
+    "name": "cloudflared",
+    "status": "none",
+    "user": null,
+    "file": "/opt/homebrew/opt/cloudflared/sh.brew.cloudflared.plist",
+    "exit_code": null
+  },
+  {
+    "name": "mailpit",
+    "status": "none",
+    "user": null,
+    "file": "/opt/homebrew/opt/mailpit/sh.brew.mailpit.plist",
+    "exit_code": null
+  },
+  {
+    "name": "ollama",
+    "status": "none",
+    "user": "testuser",
+    "file": "/Users/testuser/Library/LaunchAgents/sh.brew.ollama.plist",
+    "exit_code": null
+  },
+  {
+    "name": "unbound",
+    "status": "none",
+    "user": null,
+    "file": "/opt/homebrew/opt/unbound/sh.brew.unbound.plist",
+    "exit_code": null
+  }
+]

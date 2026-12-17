@@ -1,0 +1,5 @@
+blank_issues_enabled: false
+contact_links:
+  - name: Güvenlik Açığı Bildirimi
+    url: https://github.com/slymanmrcan/salter/security/advisories/new
+    about: Güvenlik açıklarını herkese açık issue yerine özel bildirimle iletin.

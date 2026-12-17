@@ -1,0 +1,89 @@
+gui/501/sh.brew.caddy = {
+	active count = 1
+	path = /Users/testuser/Library/LaunchAgents/sh.brew.caddy.plist
+	type = LaunchAgent
+	state = running
+
+	program = /opt/homebrew/opt/caddy/bin/caddy
+	arguments = {
+		/opt/homebrew/opt/caddy/bin/caddy
+		run
+		--config
+		/opt/homebrew/etc/Caddyfile
+	}
+
+	stdout path = /opt/homebrew/var/log/caddy.log
+	stderr path = /opt/homebrew/var/log/caddy.log
+	inherited environment = {
+		SSH_AUTH_SOCK => /var/run/com.apple.launchd.5juFQEdqIx/Listeners
+	}
+
+	default environment = {
+		PATH => /usr/bin:/bin:/usr/sbin:/sbin
+	}
+
+	environment = {
+		OSLogRateLimit => 64
+		XDG_DATA_HOME => /opt/homebrew/var/lib
+		HOME => /opt/homebrew/var/lib
+		XPC_SERVICE_NAME => sh.brew.caddy
+	}
+
+	LWCR = {
+		"reqs" => {
+			"cdhash" => {
+				"$in" => [
+					0 = 				]
+			}
+		}
+		"vers" => 1
+		"comp" => 1
+		"ccat" => 0
+	}
+
+	domain = gui/501 [100021]
+	asid = 100021
+	minimum runtime = 10
+	exit timeout = 5
+	runs = 1
+	pid = 1140
+	immediate reason = speculative
+	forks = 1
+	execs = 1
+	initialized = 1
+	trampolined = 1
+	started suspended = 0
+	proxy started suspended = 0
+	checked allocations = 0 (queried = 1)
+	checked allocations reason = no host
+	checked allocations flags = 0x0
+	last exit code = (never exited)
+
+	resource coalition = {
+		ID = 1168
+		type = resource
+		state = active
+		active count = 1
+		name = sh.brew.caddy
+	}
+
+	jetsam coalition = {
+		ID = 1169
+		type = jetsam
+		state = active
+		active count = 1
+		name = sh.brew.caddy
+	}
+
+	spawn type = daemon (3)
+	jetsam priority = 40
+	jetsam memory limit (active) = (unlimited)
+	jetsam memory limit (inactive) = (unlimited)
+	jetsamproperties category = daemon
+	jetsam thread limit = 32
+	cpumon = default
+	job state = running
+	sanitizer flags = 0x0
+
+	properties = keepalive | runatload | inferred program | managed LWCR | has LWCR
+}

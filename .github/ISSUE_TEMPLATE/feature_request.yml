@@ -1,0 +1,19 @@
+name: Feature Request
+description: Yeni provider, TUI özelliği veya macOS menü çubuğu iyileştirmesi öner
+title: "[Feature]: "
+labels: ["enhancement"]
+body:
+  - type: textarea
+    id: problem
+    attributes:
+      label: Çözdüğü problem
+      description: Bu özellik hangi ihtiyacı karşılıyor?
+    validations:
+      required: true
+
+  - type: textarea
+    id: proposal
+    attributes:
+      label: Önerilen çözüm
+    validations:
+      required: true
